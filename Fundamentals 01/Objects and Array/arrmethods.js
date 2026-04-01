@@ -52,4 +52,39 @@ let newarr1=arr1.filter(function(val){
 });
 console.log(newarr1)
 
-// Reduce-Method
+// Reduce-Method array reduce into single value
+let arr2=[1,2,3,4,4,5,6];
+let ans = arr2.reduce(function(accumulator,val){
+        return accumulator+val;
+},0);
+console.log(ans)
+
+
+// Find-Method only first matched value 
+va=arr2.find(function(val){
+    return val==1;
+});
+console.log(va)
+
+// Some-Method if condition macthed then true
+let arr3=[78,80,86,85,84]
+let marks=arr3.some(function(val){
+    return val>85;
+});
+console.log(marks)
+
+// Every-Method if sigle value not matched the condition then false
+let mark=arr3.every(function(val){
+    return val>80;
+});
+console.log(mark)
+
+// Destructuring-Method
+let arr4=[1,2,3,4,5,6,7];
+let [a,,,b]=arr4;
+console.log(a,b);
+
+// Spread-Method
+// let arr5=arr4 arr5 changes change in arr4 its a reference value
+let arr5=[...arr4] // copy  if we change value in arr5 then there is no change in arr4
+console.log(arr5)
